@@ -8,13 +8,15 @@ Util::addStyle(OCA\HelloWorld\AppInfo\Application::APP_ID, 'main');
 ?>
 <myPageContent>
     <?php
+    $receivedParameter = $_['myMessage'];
+
     if (
-        isset($_GET['getParameter']) &&
-        $_GET['getParameter'] !== ''
+        isset($receivedParameter) &&
+        $receivedParameter !== ''
     ) {
         // Display the message if it is specified
         echo '<myHeader>' .
-            $_GET['getParameter'] .
+            $receivedParameter .
             '</myHeader>';
         // Display a reset button
         $submitGetParameter = '';
