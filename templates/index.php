@@ -1,34 +1,11 @@
-<!DOCTYPE html>
-<html>
+<?php
 
-<head>
-    <title>Hello World Page</title>
-    <style>
-        /* Necessary style definitions for the page */
-        /* Center the content vertically and horizontally */
-        myPageContent {
-            width: 100%;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            height: 100%;
-        }
+declare(strict_types=1);
 
-        /* Style the header with a background color */
-        /* and some padding */
-        myHeader {
-            background-color: #4CAFF0;
-            color: #fff;
-            border-radius: 10px;
-            padding: 10px;
-            font-size: 36px;
-            margin-bottom: 20px;
-        }
-    </style>
-</head>
+use OCP\Util;
 
-<body>
+Util::addStyle(OCA\HelloWorld\AppInfo\Application::APP_ID, 'main');
+?>
     <myPageContent>
         <?php
         if (
@@ -60,6 +37,3 @@
             </button>
         </form>
     </myPageContent>
-</body>
-
-</html>
