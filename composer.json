@@ -6,7 +6,7 @@
 		{
 			"name": "C",
 			"email": "C@ty.de",
-			"homepage": ""
+			"homepage": "https://foo.com"
 		}
 	],
 	"autoload": {
